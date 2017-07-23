@@ -22,4 +22,4 @@ When the battery is almost depleted, make sure you have battery recovering items
 
 ## Gun upgrades
 Like upgrading drones with modules, you can also upgrade your guns.
-[Gun upgrades](https://github.com/WilliamEz/CustomDrones/wiki/Gun-upgrades)
+[Gun upgrades](https://github.com/nekomeowww/CustomDrones/wiki/Gun-upgrades)
